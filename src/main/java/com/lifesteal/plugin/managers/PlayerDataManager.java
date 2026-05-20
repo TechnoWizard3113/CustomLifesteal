@@ -1,6 +1,7 @@
-package com.lifesteal.plugin.data;
+package com.lifesteal.plugin.managers;
 
 import com.lifesteal.plugin.LifestealPlugin;
+import com.lifesteal.plugin.data.PlayerData;
 import org.bukkit.configuration.file.YamlConfiguration;
 
 import java.io.File;

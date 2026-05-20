@@ -1,7 +1,7 @@
 package com.lifesteal.plugin;
 
 import com.lifesteal.plugin.commands.LifestealCommand;
-import com.lifesteal.plugin.data.PlayerDataManager;
+import com.lifesteal.plugin.managers.PlayerDataManager;
 import com.lifesteal.plugin.listeners.LifestealListener;
 import com.lifesteal.plugin.managers.LifestealManager;
 import com.lifesteal.plugin.managers.WorldGroupManager;
