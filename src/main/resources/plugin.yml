@@ -1,0 +1,20 @@
+name: Lifesteal
+version: '${project.version}'
+main: com.lifesteal.plugin.LifestealPlugin
+api-version: '26.1'
+description: Per-world-group lifesteal — kill players to steal their hearts.
+authors: [ YourName ]
+
+commands:
+  lifesteal:
+    description: Lifesteal admin and player commands.
+    usage: /lifesteal <hearts|set|reset|ban|unban|reload> [player] [value]
+    permission: lifesteal.use
+
+permissions:
+  lifesteal.use:
+    description: Check your own hearts.
+    default: true
+  lifesteal.admin:
+    description: Admin control over lifesteal.
+    default: op

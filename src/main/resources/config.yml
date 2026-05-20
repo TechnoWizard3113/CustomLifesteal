@@ -1,0 +1,46 @@
+settings:
+  # Default starting hearts for a player in a group (actual HP = hearts * 2)
+  default-hearts: 10
+  # Minimum hearts a player can reach before being eliminated
+  min-hearts: 0
+  # Maximum hearts a player can reach
+  max-hearts: 20
+  # Hearts gained by killer on kill
+  hearts-on-kill: 1
+  # Hearts lost by victim on death
+  hearts-on-death: 1
+  # Command run when a player hits 0 hearts — %player% is replaced
+  elimination-command: "mvtp %player% hub"
+  # Message broadcast on elimination
+  elimination-broadcast: "&c&l%player% &r&7has been eliminated from &clifesteal&7!"
+
+# World groups — each group has its own independent heart pools per player.
+# Players in the same group share one heart count across all listed worlds.
+# You can add as many groups as you like.
+#
+# Format:
+#   groups:
+#     <group-name>:
+#       enabled: true/false   — toggle lifesteal on/off for this group
+#       worlds:
+#         - worldname
+#         - worldname_nether
+#         - worldname_the_end
+world-groups:
+  survival:
+    enabled: false
+    worlds:
+      - world
+      - world_nether
+      - world_the_end
+
+  eventworld:
+    enabled: true
+    worlds:
+      - eventworld
+
+  # Add more groups below as needed:
+  # lifesteal_arena:
+  #   enabled: true
+  #   worlds:
+  #     - lifesteal
